@@ -30,8 +30,8 @@ until the function it needs works.
 | REPORT_TEMPLATE.md | Your report outline | Fill in, export as PDF |
 
 ## Suggested split
-- Student A: Parts 1, 2, 3, 7  (data and text)
-- Student B: Parts 4, 5, 6     (decisions and routes)
+- Matthew Benitez: Parts 1, 2, 3, 7  (data and text)
+- Ali Qazwini: Parts 4, 5, 6     (decisions and routes)
 - Together: Part 8, the report, deployment and the presentation
 
 Write Part 2 (merge_sort) and Part 3 (MinHeap) early: other parts use them.

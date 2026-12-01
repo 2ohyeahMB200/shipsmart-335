@@ -27,7 +27,6 @@ Run  python check_project.py  to see which parts pass.
 from collections import deque
 from itertools import permutations
 import time
-import random, core
 
 
 # =====================================================================
@@ -474,23 +473,6 @@ def tour_heuristic(start, stops, dist):
         pass
 
     return order, tour_cost(order, dist)
-
-def make(n):
-    pts = {i: (random.random()*10, random.random()*10) for i in range(n+1)}
-    return {a: {b: ((pts[a][0]-pts[b][0])**2 + (pts[a][1]-pts[b][1])**2)**0.5 for b in pts} for a in pts}
-
-worst = 0
-for _ in range(200):
-    n = random.randint(1, 7)
-    d = make(n)
-    stops = list(range(1, n + 1))
-    o, c = core.tour_heuristic(0, stops, d)
-    _, exact = core.tour_brute_force(0, stops, d)
-    assert o[0] == 0 and sorted(o) == list(range(n + 1)), "bad tour"
-    assert abs(c - core.tour_cost(o, d)) < 1e-6, "cost doesn't match order"
-    assert c >= exact - 1e-6, "heuristic beat brute force (impossible)"
-    worst = max(worst, (c - exact) / exact if exact else 0)
-print("all good, worst gap:", round(worst * 100, 1), "%")
 
 
 # =====================================================================

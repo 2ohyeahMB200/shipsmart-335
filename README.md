@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ShipSmart
 
 Same-day delivery planner for a local fulfillment center
@@ -35,6 +34,3 @@ until the function it needs works.
 - Together: Part 8, the report, deployment and the presentation
 
 Write Part 2 (merge_sort) and Part 3 (MinHeap) early: other parts use them.
-=======
-
->>>>>>> 7469adac8b2ea9b42f8ce1ba6e0121f1f3c7c4aa
